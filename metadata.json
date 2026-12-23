@@ -1,0 +1,6 @@
+{
+  "name": "Forma3D Studio",
+  "description": "Visueller 3D & Motion Website Builder mit interaktiven Three.js-Szenen, Echtzeit-Bildbearbeitung, 3D-Textur-Bridge und React-Code-Export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
